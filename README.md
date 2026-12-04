@@ -1,4 +1,4 @@
-# Fiesta Mágica – Landing Page de eventos infantiles con Bootstrap 5
+# Kids World Eventos – Landing Page de eventos infantiles con Bootstrap 5
 
 Proyecto académico ADSO – Ficha 3606083
 Aprendiz: Geidy Johana Rodríguez Posada
