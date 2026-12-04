@@ -1,0 +1,324 @@
+  <!DOCTYPE html>      
+<html lang="es">   
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios | Kids World Eventos</title>
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <!-- Framework: Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top navbar-eventos">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="img/logo.png" alt="Logo Kids World Eventos" height="48" style="border-radius:8px">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house"></i> Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html"><i class="bi bi-people"></i> Sobre Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link active" href="productos.html" aria-current="page"><i class="bi bi-stars"></i> Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html"><i class="bi bi-envelope"></i> Contáctanos</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-link-45deg"></i> Sitios de interés</a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="https://www.icbf.gov.co/" target="_blank" rel="noopener">ICBF – Bienestar Familiar <i class="bi bi-box-arrow-up-right small"></i></a></li>
+              <li><a class="dropdown-item" href="https://www.pinterest.com/search/pins/?q=fiestas%20infantiles" target="_blank" rel="noopener">Ideas de fiestas infantiles (Pinterest) <i class="bi bi-box-arrow-up-right small"></i></a></li>
+              <li><a class="dropdown-item" href="https://www.unicef.org/colombia/" target="_blank" rel="noopener">UNICEF Colombia <i class="bi bi-box-arrow-up-right small"></i></a></li>
+              <li><a class="dropdown-item" href="https://www.mundoprimaria.com/juegos-educativos" target="_blank" rel="noopener">Juegos educativos para niños <i class="bi bi-box-arrow-up-right small"></i></a></li>
+              <li><a class="dropdown-item" href="https://www.canva.com/es_co/invitaciones/" target="_blank" rel="noopener">Invitaciones en Canva <i class="bi bi-box-arrow-up-right small"></i></a></li>
+            </ul>
+          </li>
+          <li class="nav-item ms-lg-2">
+            <button class="btn btn-dorado btn-sm px-3" data-bs-toggle="modal" data-bs-target="#modalLogin"><i class="bi bi-person-circle"></i> Iniciar sesión</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="banner-pagina banner-foto text-center text-white" style="background-image: linear-gradient(rgba(58,23,128,.55), rgba(58,23,128,.55)), url('img/servicios.jpg');">
+    <div class="container">
+      <i class="bi bi-stars display-5"></i>
+      <h1 class="display-5 mt-2">Nuestros Servicios</h1>
+      <p class="lead mb-0">Diversión para cada edad y cada tema</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="py-5">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-center gap-2 mb-4" id="filtros">
+          <button class="btn btn-filtro active" data-filtro="todos">Todos</button>
+          <button class="btn btn-filtro" data-filtro="fiesta">Fiestas completas</button>
+          <button class="btn btn-filtro" data-filtro="show">Shows y recreación</button>
+        </div>
+        <div class="row g-4" id="listaServicios">
+        <div class="col-sm-6 col-lg-4 item-servicio" data-categoria="fiesta">
+          <div class="card card-servicio h-100">
+            <img src="img/cumpleanos.jpg" class="card-img-top" alt="Cumpleaños infantiles">
+            <div class="card-body">
+              <h5 class="card-title">Cumpleaños infantiles</h5>
+              <p class="card-text">Celebración completa para niños de 1 a 12 años: decoración, torta, sorpresas y animación.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex justify-content-between align-items-center pb-3">
+              <span class="precio">Desde $650.000</span>
+              <a href="contacto.html" class="btn btn-morado btn-sm">Cotizar</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 item-servicio" data-categoria="fiesta">
+          <div class="card card-servicio h-100">
+            <img src="img/tematicas.jpg" class="card-img-top" alt="Fiestas temáticas">
+            <div class="card-body">
+              <h5 class="card-title">Fiestas temáticas</h5>
+              <p class="card-text">Superhéroes, princesas, dinosaurios, safari, espacio y más. Todo decorado según el tema que elijan.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex justify-content-between align-items-center pb-3">
+              <span class="precio">Desde $900.000</span>
+              <a href="contacto.html" class="btn btn-morado btn-sm">Cotizar</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 item-servicio" data-categoria="show">
+          <div class="card card-servicio h-100">
+            <img src="img/recreacionistas.jpg" class="card-img-top" alt="Recreacionistas">
+            <div class="card-body">
+              <h5 class="card-title">Recreacionistas</h5>
+              <p class="card-text">Juegos dirigidos, concursos, rondas y hora loca infantil para mantener a todos divertidos.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex justify-content-between align-items-center pb-3">
+              <span class="precio">Desde $250.000</span>
+              <a href="contacto.html" class="btn btn-morado btn-sm">Cotizar</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 item-servicio" data-categoria="show">
+          <div class="card card-servicio h-100">
+            <img src="img/show.jpg" class="card-img-top" alt="Show de magia y payasos">
+            <div class="card-body">
+              <h5 class="card-title">Show de magia y payasos</h5>
+              <p class="card-text">Un show de 45 minutos con magia, comedia y participación de los niños.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex justify-content-between align-items-center pb-3">
+              <span class="precio">Desde $300.000</span>
+              <a href="contacto.html" class="btn btn-morado btn-sm">Cotizar</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 item-servicio" data-categoria="show">
+          <div class="card card-servicio h-100">
+            <img src="img/inflables.jpg" class="card-img-top" alt="Inflables y juegos">
+            <div class="card-body">
+              <h5 class="card-title">Inflables y juegos</h5>
+              <p class="card-text">Castillos inflables, saltarines, piscina de pelotas y juegos de feria.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex justify-content-between align-items-center pb-3">
+              <span class="precio">Desde $280.000</span>
+              <a href="contacto.html" class="btn btn-morado btn-sm">Cotizar</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 item-servicio" data-categoria="show">
+          <div class="card card-servicio h-100">
+            <img src="img/pintucaritas.jpg" class="card-img-top" alt="Pintucaritas y globoflexia">
+            <div class="card-body">
+              <h5 class="card-title">Pintucaritas y globoflexia</h5>
+              <p class="card-text">Maquillaje artístico seguro para la piel y figuras con globos para cada invitado.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex justify-content-between align-items-center pb-3">
+              <span class="precio">Desde $180.000</span>
+              <a href="contacto.html" class="btn btn-morado btn-sm">Cotizar</a>
+            </div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="py-5 fondo-suave">
+      <div class="container">
+        <div class="text-center mb-4"><span class="etiqueta">Combos</span><h2 class="titulo-seccion">Paquetes especiales</h2></div>
+        <div id="carruselPaquetes" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner text-center">
+            <div class="carousel-item active"><div class="paquete mx-auto"><h4><i class="bi bi-gem"></i> Paquete Básico</h4><p>Decoración con globos + 2 horas de recreación + sonido para 20 niños.</p><span class="precio">$650.000</span></div></div>
+            <div class="carousel-item"><div class="paquete mx-auto"><h4><i class="bi bi-star"></i> Paquete Plus</h4><p>Todo lo del básico + show de magia + pintucaritas + mesa de dulces para 35 niños.</p><span class="precio">$1.300.000</span></div></div>
+            <div class="carousel-item"><div class="paquete mx-auto"><h4><i class="bi bi-trophy"></i> Paquete Premium</h4><p>Fiesta temática completa: decoración, inflable, show, recreación, torta y sorpresas para 50 niños.</p><span class="precio">$2.400.000</span></div></div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carruselPaquetes" data-bs-slide="prev"><span class="carousel-control-prev-icon bg-dark rounded-circle"></span><span class="visually-hidden">Anterior</span></button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carruselPaquetes" data-bs-slide="next"><span class="carousel-control-next-icon bg-dark rounded-circle"></span><span class="visually-hidden">Siguiente</span></button>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="py-5">
+      <div class="container">
+        <div class="text-center mb-4"><span class="etiqueta">Galería</span><h2 class="titulo-seccion">Complementos para la fiesta</h2></div>
+        <div class="row g-3">
+          <div class="col-6 col-md-4">
+            <a href="#" class="galeria-item" data-bs-toggle="modal" data-bs-target="#modalGaleria" data-img="img/globos.jpg" data-titulo="Decoración con globos">
+              <img src="img/globos.jpg" class="img-fluid rounded-3" alt="Decoración con globos" style="width:100%;height:220px;object-fit:cover">
+              <span><i class="bi bi-zoom-in"></i> Decoración con globos</span>
+            </a>
+          </div>
+          <div class="col-6 col-md-4">
+            <a href="#" class="galeria-item" data-bs-toggle="modal" data-bs-target="#modalGaleria" data-img="img/dulces.jpg" data-titulo="Mesa de dulces">
+              <img src="img/dulces.jpg" class="img-fluid rounded-3" alt="Mesa de dulces" style="width:100%;height:220px;object-fit:cover">
+              <span><i class="bi bi-zoom-in"></i> Mesa de dulces</span>
+            </a>
+          </div>
+          <div class="col-6 col-md-4">
+            <a href="#" class="galeria-item" data-bs-toggle="modal" data-bs-target="#modalGaleria" data-img="img/pinatas.jpg" data-titulo="Piñatas">
+              <img src="img/pinatas.jpg" class="img-fluid rounded-3" alt="Piñatas" style="width:100%;height:220px;object-fit:cover">
+              <span><i class="bi bi-zoom-in"></i> Piñatas</span>
+            </a>
+          </div>
+          <div class="col-6 col-md-4">
+            <a href="#" class="galeria-item" data-bs-toggle="modal" data-bs-target="#modalGaleria" data-img="img/titeres.jpg" data-titulo="Títeres">
+              <img src="img/titeres.jpg" class="img-fluid rounded-3" alt="Títeres" style="width:100%;height:220px;object-fit:cover">
+              <span><i class="bi bi-zoom-in"></i> Títeres</span>
+            </a>
+          </div>
+          <div class="col-6 col-md-4">
+            <a href="#" class="galeria-item" data-bs-toggle="modal" data-bs-target="#modalGaleria" data-img="img/burbujas.jpg" data-titulo="Burbujas gigantes">
+              <img src="img/burbujas.jpg" class="img-fluid rounded-3" alt="Burbujas gigantes" style="width:100%;height:220px;object-fit:cover">
+              <span><i class="bi bi-zoom-in"></i> Burbujas gigantes</span>
+            </a>
+          </div>
+          <div class="col-6 col-md-4">
+            <a href="#" class="galeria-item" data-bs-toggle="modal" data-bs-target="#modalGaleria" data-img="img/tortas.jpg" data-titulo="Tortas y ponqués">
+              <img src="img/tortas.jpg" class="img-fluid rounded-3" alt="Tortas y ponqués" style="width:100%;height:220px;object-fit:cover">
+              <span><i class="bi bi-zoom-in"></i> Tortas y ponqués</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="modal fade" id="modalGaleria" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header"><h5 class="modal-title" id="tituloGaleria">Imagen</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+          <div class="modal-body p-0"><img src="" id="imgGaleria" class="img-fluid w-100" alt=""></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="modal fade" id="modalLogin" tabindex="-1" aria-labelledby="tituloLogin" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content modal-eventos">
+        <div class="modal-header">
+          <h5 class="modal-title" id="tituloLogin"><i class="bi bi-person-lock"></i> Iniciar sesión</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <form id="formLogin" novalidate>
+          <div class="modal-body">
+            <div class="mb-3">
+              <label for="loginUsuario" class="form-label">Usuario</label>
+              <div class="input-group">
+                <span class="input-group-text"><i class="bi bi-person"></i></span>
+                <input type="text" class="form-control" id="loginUsuario" placeholder="Escribe tu usuario" required>
+                <div class="invalid-feedback">Ingresa tu usuario.</div>
+              </div>
+            </div>
+            <div class="mb-3">
+              <label for="loginClave" class="form-label">Contraseña</label>
+              <div class="input-group">
+                <span class="input-group-text"><i class="bi bi-key"></i></span>
+                <input type="password" class="form-control" id="loginClave" placeholder="Escribe tu contraseña" required>
+                <button class="btn btn-outline-secondary btn-ver-clave" type="button" data-target="loginClave" aria-label="Mostrar contraseña"><i class="bi bi-eye"></i></button>
+                <div class="invalid-feedback">Ingresa tu contraseña.</div>
+              </div>
+            </div>
+            <div id="loginError" class="alert alert-danger d-none py-2" role="alert"></div>
+            <p class="small text-muted mb-0"><i class="bi bi-info-circle"></i> Usuario de prueba: <code>admin</code> / contraseña: <code>1234</code></p>
+          </div>
+          <div class="modal-footer justify-content-between">
+            <a href="registro.html" class="link-eventos small">¿No tienes cuenta? Regístrate</a>
+            <button type="submit" class="btn btn-morado">Ingresar <i class="bi bi-box-arrow-in-right"></i></button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+ 
+  <div class="modal fade" id="modalListado" tabindex="-1" aria-labelledby="tituloListado" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content modal-eventos">
+        <div class="modal-header">
+          <h5 class="modal-title" id="tituloListado"><i class="bi bi-table"></i> Listado de aprendices – Ficha 3606083</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p class="mb-3">Bienvenido(a), <strong id="nombreSesion">usuario</strong>. Este es el listado asignado por el instructor:</p>
+          <div class="input-group mb-3">
+            <span class="input-group-text"><i class="bi bi-search"></i></span>
+            <input type="search" id="buscarTabla" class="form-control" placeholder="Buscar por nombre, documento o proyecto...">
+          </div>
+          <div class="table-responsive">
+            <table class="table table-striped table-hover align-middle" id="tablaAprendices">
+              <thead class="table-dark">
+
+
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary" id="btnCerrarSesion"><i class="bi bi-box-arrow-left"></i> Cerrar sesión</button>
+          <a href="registro.html" class="btn btn-morado"><i class="bi bi-person-plus"></i> Ir al formulario de registro</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer-eventos pt-5 pb-3">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h5 class="d-flex align-items-center gap-2"><img src="img/logo.png" alt="" height="40" style="border-radius:6px"> Kids World Eventos</h5>
+          <p class="small">Organizamos fiestas y eventos infantiles llenos de juegos, color y diversión.</p>
+        </div>
+        <div class="col-6 col-md-4">
+          <h6>Navegación</h6>
+          <ul class="list-unstyled small">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Sobre Nosotros</a></li>
+            <li><a href="productos.html">Servicios</a></li>
+            <li><a href="contacto.html">Contáctanos</a></li>
+            <li><a href="registro.html">Registro</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4">
+          <h6>Síguenos</h6>
+          <div class="redes d-flex gap-3 fs-4">
+            <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+            <a href="https://wa.me/573000000000" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr>
+      <p class="text-center small mb-0">&copy; <span id="anioActual">2026</span> Kids World Eventos · Desarrollado por Geidy Johana Rodríguez Posada · ADSO Ficha 3606083</p>
+    </div>
+  </footer>
+
+  <button id="btnArriba" class="btn btn-dorado rounded-circle" aria-label="Volver arriba"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/funciones.js"></script>
+</body>
+</html>

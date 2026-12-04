@@ -1,0 +1,8 @@
+# Archivos que Git NO debe subir a GitHub
+# (fotos originales y dibujos viejos que la página ya no usa)
+
+img/img *
+img/img[0-9].jpg
+img/gal*.svg
+img/galeria*.jpg
+img/logo.svg

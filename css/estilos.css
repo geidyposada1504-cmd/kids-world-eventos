@@ -1,0 +1,160 @@
+/* ==========================================================
+   Kids World – Eventos infantiles - Estilos personalizados
+   Proyecto: Landing Page con Bootstrap 5
+   Autora: Geidy Johana Rodríguez Posada - Ficha 3606083
+   ========================================================== */
+
+/* ---------- Variables de color y tipografía ---------- */
+:root {
+  --morado: #6a2bd9;
+  --morado-oscuro: #3a1780;
+  --rosa: #ff5d8f;
+  --dorado: #ffd23f;
+  --suave: #fff6e9;
+  --texto: #2d2d2d;
+  --fuente-titulos: 'Fredoka', 'Comic Sans MS', sans-serif;
+  --fuente-texto: 'Nunito', Arial, sans-serif;
+}
+
+body {
+  font-family: var(--fuente-texto);
+  color: var(--texto);
+  padding-top: 64px; /* espacio para la barra fija */
+}
+
+h1, h2, h3, h4, h5, .navbar-brand { font-family: var(--fuente-titulos); }
+
+/* ---------- Barra de navegación ---------- */
+.navbar-eventos {
+  background: linear-gradient(90deg, var(--morado-oscuro), var(--morado));
+  box-shadow: 0 2px 12px rgba(0,0,0,.2);
+  transition: padding .3s;
+}
+.navbar-eventos.scrolled { padding-top: .3rem; padding-bottom: .3rem; }
+.navbar-eventos .nav-link { color: rgba(255,255,255,.85); font-weight: 500; position: relative; }
+.navbar-eventos .nav-link:hover,
+.navbar-eventos .nav-link.active { color: var(--dorado); }
+@media (min-width: 992px) {
+  .navbar-eventos .nav-link.active::after {
+    content: ""; position: absolute; left: .5rem; right: .5rem; bottom: 0;
+    height: 2px; background: var(--dorado); border-radius: 2px;
+  }
+}
+
+/* ---------- Botones ---------- */
+.btn-morado { background: var(--morado); color: #fff; border: none; border-radius: 50px; }
+.btn-morado:hover { background: var(--rosa); color: #fff; }
+.btn-outline-morado { border: 2px solid var(--morado); color: var(--morado); }
+.btn-outline-morado:hover { background: var(--morado); color: #fff; }
+.btn-dorado { background: var(--dorado); color: var(--morado-oscuro); font-weight: 600; border: none; }
+.btn-dorado:hover { background: #ffd36e; color: var(--morado-oscuro); }
+.btn-filtro { border: 2px solid var(--morado); color: var(--morado); border-radius: 50px; padding: .3rem 1.2rem; }
+.btn-filtro.active, .btn-filtro:hover { background: var(--morado); color: #fff; }
+.link-eventos { color: var(--morado); }
+
+/* ---------- Secciones ---------- */
+.fondo-suave { background: var(--suave); }
+.etiqueta {
+  display: inline-block; color: var(--rosa); font-weight: 600;
+  text-transform: uppercase; letter-spacing: 2px; font-size: .8rem;
+}
+.titulo-seccion { color: var(--morado); font-weight: 700; margin-bottom: 1rem; }
+.lista-check { list-style: none; padding: 0; }
+.lista-check li::before { content: "\F26E"; font-family: "bootstrap-icons"; color: var(--rosa); margin-right: .5rem; }
+
+.banner-pagina {
+  background: linear-gradient(135deg, var(--morado-oscuro), var(--rosa));
+  padding: 4rem 0 3rem;
+}
+
+/* ---------- Estadísticas ---------- */
+.stat {
+  background: #fff; border-radius: 1rem; padding: 1.5rem 1rem;
+  box-shadow: 0 6px 20px rgba(75,29,107,.12);
+  font-size: 2.2rem; font-weight: 700; color: var(--morado);
+}
+.stat p { font-size: .9rem; font-weight: 400; color: #666; margin: 0; }
+
+/* ---------- Cards ---------- */
+.card-servicio { border: none; border-radius: 1.5rem; overflow: hidden; box-shadow: 0 6px 20px rgba(0,0,0,.08); transition: transform .3s, box-shadow .3s; }
+.card-servicio:hover { transform: translateY(-8px); box-shadow: 0 14px 30px rgba(75,29,107,.25); }
+.card-servicio .card-title { color: var(--morado); }
+.precio { color: var(--rosa); font-weight: 600; }
+
+.card-info { border: none; border-radius: 1rem; border-top: 5px solid var(--dorado); box-shadow: 0 6px 20px rgba(0,0,0,.06); }
+.icono-info { font-size: 2.5rem; color: var(--rosa); }
+
+.objetivo { text-align: center; padding: 1.5rem; border-radius: 1rem; background: var(--suave); height: 100%; transition: background .3s; }
+.objetivo i { font-size: 2.2rem; color: var(--morado); }
+.objetivo:hover { background: #f1e4f7; }
+
+.testimonio { background: var(--suave); border-left: 4px solid var(--rosa); padding: 1.5rem; border-radius: .5rem; height: 100%; }
+.testimonio p { font-style: italic; }
+.testimonio span { color: var(--morado); font-weight: 600; font-size: .9rem; }
+
+.paquete { max-width: 520px; background: #fff; border-radius: 1rem; padding: 2rem 3rem; box-shadow: 0 6px 20px rgba(0,0,0,.08); }
+.paquete h4 { color: var(--morado); }
+
+/* ---------- Galería ---------- */
+.galeria-item { position: relative; display: block; overflow: hidden; border-radius: .75rem; }
+.galeria-item img { transition: transform .4s; }
+.galeria-item span {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  background: rgba(46,15,69,.6); color: #fff; font-weight: 600; opacity: 0; transition: opacity .3s;
+}
+.galeria-item:hover img { transform: scale(1.08); }
+.galeria-item:hover span { opacity: 1; }
+
+/* ---------- Llamado a la acción ---------- */
+.cta { background: linear-gradient(135deg, var(--rosa), var(--morado)); }
+
+/* ---------- Modales ---------- */
+.modal-eventos .modal-header { background: var(--morado); color: #fff; }
+
+/* ---------- Contacto ---------- */
+.datos-contacto li { margin-bottom: .8rem; }
+.datos-contacto i { color: var(--rosa); margin-right: .5rem; }
+
+/* ---------- Pie de página ---------- */
+.footer-eventos { background: var(--morado-oscuro); color: rgba(255,255,255,.8); }
+.footer-eventos h5, .footer-eventos h6 { color: #fff; }
+.footer-eventos a { color: rgba(255,255,255,.8); text-decoration: none; }
+.footer-eventos a:hover { color: var(--dorado); }
+
+/* ---------- Botón volver arriba ---------- */
+#btnArriba {
+  position: fixed; right: 20px; bottom: 20px; width: 46px; height: 46px;
+  display: none; z-index: 1000; box-shadow: 0 4px 12px rgba(0,0,0,.3);
+}
+
+/* ---------- Animaciones ---------- */
+.aparecer { opacity: 0; transform: translateY(30px); transition: opacity .8s ease, transform .8s ease; }
+.aparecer.visible { opacity: 1; transform: none; }
+
+@keyframes latido { 0%,100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+.cta .btn-dorado { animation: latido 2s infinite; }
+
+/* ---------- Ajustes responsivos ---------- */
+@media (max-width: 576px) {
+  .banner-pagina { padding: 3rem 0 2rem; }
+  .paquete { padding: 1.5rem; }
+  .stat { font-size: 1.7rem; }
+}
+
+/* ---------- Toques infantiles ---------- */
+.btn-dorado, .btn-outline-morado { border-radius: 50px; }
+.objetivo h5 { color: var(--morado); }
+.navbar-brand img { animation: flotar 3s ease-in-out infinite; }
+@keyframes flotar { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+
+/* ---------- Foto principal del carrusel ---------- */
+.foto-principal { height: 500px; object-fit: contain; background: #e6f4ff; }
+@media (max-width: 576px) { .foto-principal { height: 40vh; } }
+
+/* ---------- Fotos propias ---------- */
+.card-img-top { height: 220px; object-fit: cover; }
+.banner-foto {
+  background-size: cover;
+  background-position: center;
+  padding: 6rem 0 5rem;
+}
