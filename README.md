@@ -1,6 +1,6 @@
 # Kids World Eventos – Landing Page de eventos infantiles con Bootstrap 5
 
-Proyecto académico ADSO – Ficha 3606083
+Proyecto académico ADSO – Ficha 3606083 – Versión de la rama develop
 Aprendiz: Geidy Johana Rodríguez Posada
 Proyecto asignado: **Eventos**
 
