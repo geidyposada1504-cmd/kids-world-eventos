@@ -85,5 +85,5 @@ ProyectoWeb/
 Toma pantallazos de cada paso para el documento Word.
 
 ## Enlaces de los repositorios
-- Repositorio por consola: _(pegar enlace)_
+- Repositorio por consola: https://github.com/geidyposada1504-cmd/kids-world-eventos
 - Repositorio con VS Code: _(pegar enlace)_
