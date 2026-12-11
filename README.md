@@ -47,7 +47,7 @@ ProyectoWeb/
 | 5 | `git status` | Muestra qué archivos cambiaron |
 | 6 | `git add .` | Prepara todos los archivos para el commit |
 | 7 | `git commit -m "Estructura inicial del sitio Fiesta Mágica"` | Guarda los cambios con un mensaje descriptivo |
-| 8 | `git branch -M main` | Renombra la rama principal a main |
+| 8 | `git branch` | Verifica que la rama principal se llama main |
 | 9 | `git remote add origin https://github.com/USUARIO/fiesta-magica.git` | Conecta con el repositorio de GitHub |
 | 10 | `git push -u origin main` | Sube los cambios a GitHub |
 | 11 | `git branch develop` y `git branch geidy` | Crea las ramas develop y la tuya |
